@@ -1,0 +1,17 @@
+http://SERVER-IP:3000  (admin/admin)
+
+sudo vi /etc/yum.repos.d/grafana.repo
+
+[grafana]
+name=grafana
+baseurl=https://packages.grafana.com/oss/rpm
+enabled=1
+gpgcheck=0
+
+sudo yum install grafana -y
+sudo systemctl start grafana-server
+sudo systemctl enable grafana-server
+
+
+Import Prometheus as Data Source
+Dashboard Import 1860
